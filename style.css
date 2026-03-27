@@ -1,0 +1,76 @@
+:root {
+    --bg-color: #542369;
+    --btn-bg: #271f52;
+    --text-color: #ffffff;
+    --bold-color: #cc00b8;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: sans-serif;
+    margin: 0;
+    transition: background 0.3s, color 0.3s;
+}
+
+main { 
+    max-width: 800px; 
+    margin: 0 auto; 
+    padding: 20px; 
+}
+
+section {
+    background: rgba(0, 0, 0, 0.2);
+    padding: 2rem;
+    margin-bottom: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+b, strong, th, h1, h2, h3 {
+    color: var(--bold-color);
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+button {
+    background-color: var(--btn-bg);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+table { 
+    width: 100%; 
+    border-collapse: collapse; 
+    margin-top: 10px; 
+}
+
+th, td { 
+    padding: 10px; 
+    border: 1px solid var(--bold-color); 
+    text-align: left; 
+}
+
+.project-card { 
+    border-left: 5px solid var(--btn-bg); 
+    padding-left: 1rem; 
+    margin-top: 1rem; 
+}
+
+nav ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    padding: 10px;
+    background: #111;
+}
+
+nav li {
+    cursor: pointer;
+    color: white;
+}

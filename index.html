@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Homework 9 - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+    <nav>
+        <ul id="nav-menu"></ul>
+    </nav>
+
+    <main>
+
+        <section id="skills-section">
+            <h2>Add Your Skills</h2>
+
+            <input type="text" id="skill-input" placeholder="Enter a skill">
+            <button id="add-skill-btn">Add Skill</button>
+
+
+            <input type="text" id="skill-search" placeholder="Search skills..." style="margin-top:10px;">
+
+            <ul id="skills-list"></ul>
+        </section>
+
+
+        <section>
+            <h2>Resume</h2>
+            <button id="download-resume">Download Resume</button>
+            <p>Total Downloads: <span id="download-count">0</span></p>
+        </section>
+
+        <section>
+            <h2>Experience</h2>
+            <div id="experience-table-container"></div>
+        </section>
+
+
+        <section>
+            <h2>Education</h2>
+            <div id="education-table-container"></div>
+        </section>
+
+
+        <section id="projects">
+            <h2>Projects</h2>
+            <button id="sort-projects">Sort by Deadline</button>
+            <div id="projects-list"></div>
+        </section>
+    </main>
+
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+
+    <script src="app.js"></script>
+</body>
+</html>
